@@ -1,2 +1,1 @@
-# netflix-devsecops-
-Netflix clone devssecops CI/CD Project 
+#Netflix devsecops Project 
